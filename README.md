@@ -35,6 +35,7 @@ int main() {
     printf("String Literal: %s\n", "Hello, World!");
     return 0;
 }
+
 # Output:<img width="1301" height="367" alt="image" src="https://github.com/user-attachments/assets/a352dd74-ae5d-4e8f-8010-595e72cadde0" />
 
 # Result: 
